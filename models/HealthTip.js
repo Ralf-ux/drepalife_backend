@@ -9,6 +9,10 @@ const HealthTipSchema = new mongoose.Schema({
     type: String,
     required: true,
   },
+  authorName: {
+    type: String,
+    default: 'Health Expert',
+  },
 }, { timestamps: true });
 
 const HealthTip = mongoose.model('HealthTip', HealthTipSchema);

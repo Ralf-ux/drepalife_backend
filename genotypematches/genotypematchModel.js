@@ -23,7 +23,7 @@ const GenotypeMatchSchema = new Schema({
   },
   userId: {
     type: Schema.Types.ObjectId,
-    ref: "User",
+    ref: "Users",
   },
   createdAt: {
     type: Date,

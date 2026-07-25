@@ -1,29 +1,26 @@
 {
-  "name": "backend",
+  "name": "drepalife-backend",
   "version": "1.0.0",
-  "description": "",
+  "description": "Drepalife backend API",
   "license": "ISC",
   "author": "Ralph",
   "type": "module",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "nodemon "
+    "dev": "nodemon index.js",
+    "start": "node index.js"
   },
   "dependencies": {
     "axios": "^1.11.0",
     "bcrypt": "^6.0.0",
-    "body-parser": "^2.2.0",
     "cors": "^2.8.5",
     "dotenv": "^17.2.2",
     "express": "^5.1.0",
+    "express-rate-limit": "^7.5.1",
+    "helmet": "^8.3.0",
     "jsonwebtoken": "^9.0.2",
-    "module": "^1.2.5",
     "mongoose": "^8.17.1",
-    "mongose": "^0.0.2-security",
-    "nodemon": "^3.1.10",
-    "openai": "^5.20.0",
-    "react-native-toast-message": "^2.3.3"
+    "nodemon": "^3.1.10"
   },
   "repository": {
     "type": "git",
